@@ -1,4 +1,5 @@
-﻿using System;
+﻿using CYCLES_PART2;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Security.Cryptography.X509Certificates;
@@ -18,26 +19,24 @@ namespace CYCLES_PART2
             return secretNumber;
         }
 
-        public static bool Guess(int SecretNumber)
+        public static int Guess(int SecretNumber)
         {
             int guess = int.Parse(Console.ReadLine());
             if (guess == SecretNumber)
             {
-                return true;
+                return guess;
             }
             else
             {
-                return false;
+                return guess;
             }
-            //return guess = SecretNumber; предложили написать по-другому но я не шарю, так что не.
         }
-            //задание 2.
            public static int Numberss()
             {
             Console.WriteLine("GIMME YOUR  NUMBERRR!!");
             int c = int.Parse(Console.ReadLine());
             return c;
             }
+
     }
 }
-
