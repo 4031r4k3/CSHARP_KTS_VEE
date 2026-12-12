@@ -89,7 +89,10 @@ namespace CYCLES_PART2
                     Console.WriteLine("Число " + a + " совершенное.");
                 }
             }
+            METHODS.rectangle();
+            int el = int.Parse(Console.ReadLine());
+            Console.WriteLine("Результат:");
+            METHODS.tree(el);
         }
-
     }
 }
