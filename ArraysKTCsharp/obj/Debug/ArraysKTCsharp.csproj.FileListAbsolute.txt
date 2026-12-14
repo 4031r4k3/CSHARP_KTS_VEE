@@ -1,0 +1,7 @@
+C:\Users\User\Desktop\ProjectsVisualStudio\ArraysKTCsharp\bin\Debug\ArraysKTCsharp.exe.config
+C:\Users\User\Desktop\ProjectsVisualStudio\ArraysKTCsharp\bin\Debug\ArraysKTCsharp.exe
+C:\Users\User\Desktop\ProjectsVisualStudio\ArraysKTCsharp\bin\Debug\ArraysKTCsharp.pdb
+C:\Users\User\Desktop\ProjectsVisualStudio\ArraysKTCsharp\obj\Debug\ArraysKTCsharp.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\ProjectsVisualStudio\ArraysKTCsharp\obj\Debug\ArraysKTCsharp.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\ProjectsVisualStudio\ArraysKTCsharp\obj\Debug\ArraysKTCsharp.exe
+C:\Users\User\Desktop\ProjectsVisualStudio\ArraysKTCsharp\obj\Debug\ArraysKTCsharp.pdb
